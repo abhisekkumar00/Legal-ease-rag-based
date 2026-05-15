@@ -1,0 +1,115 @@
+NON-DISCLOSURE AGREEMENT (NDA)
+
+This Non-Disclosure Agreement ("Agreement") is entered into as of January 1, 2024, between:
+
+Party A: TechCorp Private Limited, a company incorporated under the laws of India, having its registered office at 123 MG Road, Bangalore, Karnataka 560001 ("Disclosing Party")
+
+AND
+
+Party B: Rajesh Kumar, an individual residing at 45 Green Park, New Delhi 110016 ("Receiving Party")
+
+COLLECTIVELY referred to as "the Parties."
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. DEFINITION OF CONFIDENTIAL INFORMATION
+
+1.1 "Confidential Information" means any and all information or data that has or could have commercial value or other utility in the business in which Disclosing Party is engaged. If Confidential Information is in written form, the Disclosing Party shall label or stamp the materials with the word "Confidential" or some similar warning.
+
+1.2 Confidential Information includes but is not limited to: trade secrets, business plans, financial data, customer lists, proprietary software, technical specifications, product designs, marketing strategies, pricing information, and any other information that is designated as confidential.
+
+1.3 Confidential Information does NOT include information that:
+   (a) Is or becomes publicly known through no breach of this Agreement;
+   (b) Was rightfully in Receiving Party's possession before disclosure;
+   (c) Is independently developed by Receiving Party without use of Confidential Information;
+   (d) Is received from a third party without restriction.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+2. OBLIGATIONS OF RECEIVING PARTY
+
+2.1 The Receiving Party agrees to:
+   (a) Keep all Confidential Information strictly confidential;
+   (b) Not disclose Confidential Information to any third party without prior written consent of the Disclosing Party;
+   (c) Use Confidential Information solely for the purpose of evaluating a potential business relationship between the Parties;
+   (d) Protect the Confidential Information using the same degree of care it uses for its own confidential information, but in no event less than reasonable care;
+   (e) Promptly notify the Disclosing Party of any unauthorized disclosure or use of Confidential Information.
+
+2.2 The Receiving Party may disclose Confidential Information to its employees or contractors who have a need-to-know, provided such individuals are bound by confidentiality obligations at least as protective as this Agreement.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+3. TERM AND TERMINATION
+
+3.1 This Agreement shall commence on the date first written above and shall remain in effect for a period of THREE (3) YEARS, unless earlier terminated.
+
+3.2 Either Party may terminate this Agreement upon thirty (30) days written notice to the other Party.
+
+3.3 Upon termination, the Receiving Party shall promptly return or destroy all Confidential Information and certify in writing that it has done so.
+
+3.4 Obligations of confidentiality shall survive termination of this Agreement for a period of FIVE (5) YEARS from the date of termination.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+4. INTELLECTUAL PROPERTY
+
+4.1 All Confidential Information disclosed under this Agreement remains the sole and exclusive property of the Disclosing Party.
+
+4.2 This Agreement does not grant the Receiving Party any license or right to use the Confidential Information except as expressly stated herein.
+
+4.3 Any inventions, developments, or improvements made by the Receiving Party using the Confidential Information shall be owned exclusively by the Disclosing Party.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+5. LIABILITY AND INDEMNIFICATION
+
+5.1 The Receiving Party acknowledges that breach of this Agreement may cause irreparable harm to the Disclosing Party for which monetary damages would be an inadequate remedy.
+
+5.2 In the event of a breach, the Disclosing Party shall be entitled to seek injunctive relief, specific performance, and any other remedies available at law or in equity.
+
+5.3 The Receiving Party shall indemnify, defend, and hold harmless the Disclosing Party from any claims, damages, losses, or expenses (including reasonable attorney fees) arising from the Receiving Party's breach of this Agreement.
+
+5.4 LIMITATION OF LIABILITY: In no event shall either Party be liable for indirect, incidental, special, or consequential damages, even if advised of the possibility of such damages.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+6. GOVERNING LAW AND DISPUTE RESOLUTION
+
+6.1 This Agreement shall be governed by and construed in accordance with the laws of India, specifically the Indian Contract Act, 1872.
+
+6.2 Any disputes arising out of or in connection with this Agreement shall first be attempted to be resolved through good-faith negotiation between the Parties.
+
+6.3 If negotiation fails, disputes shall be referred to arbitration under the Arbitration and Conciliation Act, 1996. The arbitration shall be conducted in Bangalore, Karnataka, in the English language.
+
+6.4 The courts of Bangalore, Karnataka shall have exclusive jurisdiction for any legal proceedings.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+7. GENERAL PROVISIONS
+
+7.1 ENTIRE AGREEMENT: This Agreement constitutes the entire agreement between the Parties with respect to its subject matter and supersedes all prior negotiations, representations, or agreements.
+
+7.2 AMENDMENTS: This Agreement may only be amended in writing signed by both Parties.
+
+7.3 SEVERABILITY: If any provision of this Agreement is found to be unenforceable, the remaining provisions shall remain in full force and effect.
+
+7.4 WAIVER: Failure to enforce any provision of this Agreement shall not constitute a waiver of the right to enforce such provision in the future.
+
+7.5 NO PARTNERSHIP: Nothing in this Agreement shall be construed to create a partnership, joint venture, or employment relationship between the Parties.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+IN WITNESS WHEREOF, the Parties have executed this Agreement as of the date first written above.
+
+DISCLOSING PARTY:
+TechCorp Private Limited
+Signed: _______________________
+Name: Amit Sharma
+Title: Chief Executive Officer
+Date: January 1, 2024
+
+RECEIVING PARTY:
+Rajesh Kumar
+Signed: _______________________
+Name: Rajesh Kumar
+Date: January 1, 2024
